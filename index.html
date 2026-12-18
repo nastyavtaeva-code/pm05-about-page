@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная визитка: страница о себе, навыках и контактах.">
+  <title>О себе — Арташина Анастасия</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <article class="profile-card" aria-labelledby="profile-title">
+      <div class="profile-card__visual">
+        <span class="eyebrow">УЧЕБНАЯ ВИЗИТКА</span>
+        <img class="profile-photo" src="assets/avatar.svg" alt="Декоративная иллюстрация вместо личной фотографии">
+        <p class="photo-note">Иллюстрация-заглушка</p>
+      </div>
+
+      <div class="profile-card__content">
+        <p class="eyebrow eyebrow--red">ПРИВЕТ, МИР!</p>
+        <h1 id="profile-title">Арташина<br><span>Анастасия Антоновна</span></h1>
+        <p class="intro">Изучаю информационные системы и программирование. Сейчас осваиваю основы HTML и CSS и собираю свою первую аккуратную веб-страницу.</p>
+
+        <section class="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Что мне интересно</h2>
+          <ul>
+            <li>Структурировать информацию с помощью HTML</li>
+            <li>Подбирать цвета и отступы в CSS</li>
+            <li>Внимательно проверять детали и результат</li>
+          </ul>
+        </section>
+
+        <nav class="contacts" aria-label="Контактные ссылки">
+          <a class="contact-link" href="mailto:demo@example.com"><span aria-hidden="true">✉</span> demo@example.com</a>
+          <a class="contact-link" href="tel:+70000000000"><span aria-hidden="true">☎</span> +7 000 000-00-00</a>
+          <a class="contact-link" href="https://example.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> Портфолио</a>
+        </nav>
+        <p class="demo-note">Контакты и ссылка выше — демонстрационные заполнители; замените их перед публикацией.</p>
+      </div>
+    </article>
+    <footer class="site-footer">© 2025 Моя визитка</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Декоративный аватар</title>
+  <desc id="desc">Абстрактная иллюстрация с силуэтом человека на светлом фоне.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8e5df"/><stop offset="1" stop-color="#f1d5d9"/></linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="160" fill="url(#bg)"/>
+  <circle cx="160" cy="119" r="55" fill="#e8ad96"/>
+  <path d="M79 277c9-56 37-86 81-86s72 30 81 86" fill="#42506a"/>
+  <path d="M105 113c3-47 29-71 60-71 35 0 57 27 57 65-17-6-29-22-34-37-17 24-45 39-83 43z" fill="#394254"/>
+  <circle cx="140" cy="124" r="4" fill="#283243"/><circle cx="181" cy="124" r="4" fill="#283243"/>
+  <path d="M145 149c9 8 20 8 29 0" fill="none" stroke="#9a5a56" stroke-linecap="round" stroke-width="4"/>
+</svg>
